@@ -1,7 +1,7 @@
 ---
 name: investment-brief-generator
 description: 股票分析 AI 工具 | 智能投资简报生成器 - 自动生成个股分析报告、市场热点追踪、持仓监控。支持 A股/港股/美股，实时股价查询，技术分析，研报生成。一键生成专业 Markdown 投资报告。
-homepage: https://github.com/openclaw/investment-brief-generator
+homepage: https://github.com/ryan-wuxl/investment-brief-generator
 metadata:
   openclaw:
     emoji: 📈
